@@ -5,21 +5,21 @@
 class Logq < Formula
   desc "Fast, interactive log explorer for the terminal"
   homepage "https://github.com/riccardomerenda/logq"
-  version "0.6.2"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/riccardomerenda/logq/releases/download/v0.6.2/logq_0.6.2_darwin_amd64.tar.gz"
-      sha256 "6fc6a46588e9c0b3cabfa08a29cedfec50b97a8aef9a50a18772f041f1ef7d38"
+      url "https://github.com/riccardomerenda/logq/releases/download/v0.7.0/logq_0.7.0_darwin_amd64.tar.gz"
+      sha256 "d9a293205251a1ef06febfb2449a942d3c8b98a64547e9214ea8ab91b5065da8"
 
       define_method(:install) do
         bin.install "logq"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/riccardomerenda/logq/releases/download/v0.6.2/logq_0.6.2_darwin_arm64.tar.gz"
-      sha256 "cd94affd894c6c61de7e6a1f0d66336c6f12fea03ce21842d4996b0a2ab6e24b"
+      url "https://github.com/riccardomerenda/logq/releases/download/v0.7.0/logq_0.7.0_darwin_arm64.tar.gz"
+      sha256 "5d909f6f5fc9370047273a22a1bba248b6b75443dfc3da4053131c05c16ca770"
 
       define_method(:install) do
         bin.install "logq"
@@ -29,15 +29,15 @@ class Logq < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/riccardomerenda/logq/releases/download/v0.6.2/logq_0.6.2_linux_amd64.tar.gz"
-      sha256 "12d1b8e2d21219eec78436f1fbedc0d7e9fedfd5d0f70189d6fa01c3d3318c31"
+      url "https://github.com/riccardomerenda/logq/releases/download/v0.7.0/logq_0.7.0_linux_amd64.tar.gz"
+      sha256 "09755a85bd046bca3d8fb97ea15fcde1fd97a9624c02911829035d8490167e3a"
       define_method(:install) do
         bin.install "logq"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/riccardomerenda/logq/releases/download/v0.6.2/logq_0.6.2_linux_arm64.tar.gz"
-      sha256 "622f2cffdc9678596604ffddfcc0b6cbba5fb11a3d7c8e1ec49bc37988fadcd5"
+      url "https://github.com/riccardomerenda/logq/releases/download/v0.7.0/logq_0.7.0_linux_arm64.tar.gz"
+      sha256 "50a76326cb335104f9d0c9a4e4805469c66d28a325fc74a91153d42513febcf5"
       define_method(:install) do
         bin.install "logq"
       end
